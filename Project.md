@@ -12,9 +12,11 @@ The code style proposed for Typescript for variables, methods, classes and such 
 
 This is a guide through the project files to help understand the project and maybe guide a contribution. If you're interested in put something to work, check the [API](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API) page.
 
+
 ## index.ts
 
 Every folder in the project must haven and index.ts exporting all the content in the files inside the folder. This will help customization and development.
+
 
 ## [types.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/types.ts)
 
@@ -24,9 +26,11 @@ All the types declared in the project must come here. This will help us track th
 
 If there's a constant value appearing throughout the project, it must be declared here, it's the same principle used in the `types.ts` file.
 
+
 ## [WebHelpDeskProvider.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/const.ts)
 
 This file has three main objectives: expose the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts) in a "programmer friendly" way, setting the context value and deciding whether to use an [AbsoluteWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#absolutewebhelpdesktsx) or a [ModalWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#modalwebhelpdesktsx).
+
 
 ## [context](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context)
 
@@ -36,11 +40,17 @@ This is reserved to contexts created using [React Context](https://en.reactjs.or
 
 This is the main project context and it's mainly used to make the [useWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#use-web-help-deskts) hook available to all its children.
 
+
 ## [components](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components)
+
+A folder to contain all the react components used in the project.
 
 ### [AbsoluteWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/AbsoluteWebHelpDesk.tsx)
 
+Component that mounts the Webview once and keep it alive while its 
+
 ### [ModalWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/ModalWebHelpDesk.tsx)
+
 
 ## [hooks](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/hooks)
 
