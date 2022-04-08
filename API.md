@@ -17,9 +17,13 @@ Shared between [AbsoluteWebHelpDeskConfig](https://github.com/PlinioMayer/react-
 
 Only prop required, must be a uri pointing to an html in the web or in the filesytem.
 
+***
+
 ### activityIndicatorEnabled (boolean)
 
 Defaults to true. If true, will created a centered activity indicator to be showed while the help desk widget loads (the body in the html must be transparent). Every prop in an [ActivityIndicator](https://reactnative.dev/docs/activityindicator) may be passed using  and will override the default ones.
+
+***
 
 ### activityIndicatorProps ([ActivityIndicatorProps](https://reactnative.dev/docs/activityindicator#props))
 
@@ -28,6 +32,8 @@ Defaults to:
 ```tsx
 <ActivityIndicator color="blue" size="large" {...props.activityIndicatorProps} />
 ```
+
+***
 
 ### webviewProps ([WebViewProps](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Reference.md))
 
@@ -51,9 +57,13 @@ Defaults to:
 />
 ```
 
+***
+
 ### initScript (boolean)
 
 injected using [webView.injectScript(initScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) in the [onLoadEnd](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Reference.md#onloadend) event.
+
+***
 
 ## ModalWebHelpDeskConfig
 
@@ -74,6 +84,8 @@ Defaults to:
     {/* ... */}
 </Modal>
 ```
+
+***
 
 ## AbsoluteWebHelpDeskConfig
 
