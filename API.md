@@ -21,11 +21,63 @@ Only prop required, must be a uri pointing to an html in the web or in the files
 
 Defaults to true. If true, will created a centered activity indicator to be showed while the help desk widget loads (the body in the html must be transparent). Every prop in an [ActivityIndicator](https://reactnative.dev/docs/activityindicator) may be passed using  and will override the default ones.
 
-### activityIndicatorProps ([ActivityIndicator](https://reactnative.dev/docs/activityindicator#props))
+### activityIndicatorProps ([ActivityIndicatorProps](https://reactnative.dev/docs/activityindicator#props))
+
+Defaults to:
+
+```tsx
+<ActivityIndicator color="blue" size="large" {...props.activityIndicatorProps} />
+```
+
+### webviewProps ([WebViewProps](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Reference.md))
+
+Defaults to:
+
+```tsx
+<WebView
+    style={{backgroundColor: 'transparent'}}
+    containerStyle={{
+        position: 'absolute',
+        top: 0,
+        bottom: 0,
+        left: 0,
+        right: 0
+    }}
+    source={{uri: props.uri}}
+    allowFileAccess
+    onMessage={onMessage}
+    onLoadEnd={onLoadEnd}
+    {...props.webViewProps}
+/>
+```
+
+### initScript (boolean)
+
+injected using [webView.injectScript(initScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) in the [onLoadEnd](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Reference.md#onloadend) event.
+
+## ModalWebHelpDeskConfig
+
+Configurations used when the property `useModal` is set to `true` or if unset as it is the default true is its default value.
+
+### modalProps ([ModaProps](https://reactnative.dev/docs/modal#props))
+
+Defaults to:
+
+```tsx
+<Modal
+    animationType="slide"
+    transparent={true}
+    visible={webHelpDesk.isOpened}
+    onRequestClose={close}
+    {...props.modalProps}
+>
+    {/* ... */}
+</Modal>
+```
 
 ## AbsoluteWebHelpDeskConfig
 
-## ModalWebHelpDeskConfig
+Configurations used when the property `useModal` is set to `false`.
 
 
 # useWebHelpDesk
