@@ -47,14 +47,19 @@ A folder to contain all the react components used in the project.
 
 ### [AbsoluteWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/AbsoluteWebHelpDesk.tsx)
 
-Component that mounts the Webview once and keep it alive while its 
+Component that mounts the Webview once and keep it alive while its [WebHelpDeskProvider](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskprovidertsx) parent is mounted. It's basically an absolute positioned View with varying height.
 
 ### [ModalWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/ModalWebHelpDesk.tsx)
+
+Component that uses a [React Native Modal](https://reactnative.dev/docs/modal) that remounts the Webview every time it is reopened.
 
 
 ## [hooks](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/hooks)
 
+A folder to contain all the react hooks used in the project.
+
 ### [use-web-help-desk.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/hooks/use-web-help-desk.ts)
 
+A simple wrapper around the React's `useContext` hook, exposing the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts).
 
 
