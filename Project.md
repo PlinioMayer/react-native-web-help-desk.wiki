@@ -26,17 +26,25 @@ If there's a constant value appearing throughout the project, it must be declare
 
 ## [WebHelpDeskProvider.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/const.ts)
 
-This file has three main objectives: expose the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts) in a "programmer friendly" way, setting the context value and deciding whether to use an [AbsoluteWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#absolutewebhelpdesktsx) or a 
+This file has three main objectives: expose the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts) in a "programmer friendly" way, setting the context value and deciding whether to use an [AbsoluteWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#absolutewebhelpdesktsx) or a [ModalWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#modalwebhelpdesktsx).
 
 ## [context](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context)
 
+This is reserved to contexts created using [React Context](https://en.reactjs.org/docs/context.html), but may be further used to keep contexts created using Redux and similar.
+
 ### [WebHelpDeskContext.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context/WebHelpDeskContext.ts)
+
+This is the main project context and it's mainly used to make the [useWebHelpDesk]()
 
 ## [components](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components)
 
 ### [AbsoluteWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/AbsoluteWebHelpDesk.tsx)
 
 ### [ModalWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/ModalWebHelpDesk.tsx)
+
+## [hooks](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/hooks)
+
+### [use-web-help-desk.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/hooks/use-web-help-desk.ts)
 
 
 
