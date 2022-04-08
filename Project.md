@@ -4,8 +4,18 @@ This project was developed using Typescript as programming language (so far, no 
 
 ***
 
+# Naming convention
+
+The code style proposed for Typescript for variables, methods, classes and such is all followed and reinforced by the linter. The files on the other hand follow this logic: if it's .ts a file exporting simple objects, variables, functions etc., it will follow a more Typescript(ish) filename using Kebab Case (this is also used when declaring hooks.). Now, if the file is .tsx with a react export default component, then Pascal Case will be used.
+
+***
+
 # Files and directories
+
+This is a guide through the project files to help understand the project and maybe guide a contribution. If you're interested in put something to work, check the [API](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API) page.
 
 ## [types.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/types.ts)
 
-All the types declared in the project must come here. This will help us track the available types and avoid having two types doing the same job. If you're looking for the types reference, go [here](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API).
+All the types declared in the project must come here. This will help us track the available types and avoid having two types doing the same job. 
+
+
