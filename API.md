@@ -1,0 +1,1 @@
+This is where all types are explored, configurations explained and you can understand exactly what you're adding to your project.
