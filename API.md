@@ -2,7 +2,7 @@ This is where all types are explored, configurations explained and you can under
 
 # WebHelpDeskProvider
 
-React component used to allow its children to call the [useWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#usewebhelpdesk) hook. It receives props of the type `PropsWithChildren<WebHelpDeskConfig>`. Read about the configuration options here.
+React component used to allow its children to call the [useWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#usewebhelpdesk) hook. It receives props of the type `PropsWithChildren<WebHelpDeskConfig>`. Read about the configuration options [here](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#webhelpdeskconfig).
 
 
 # WebHelpDeskConfig
