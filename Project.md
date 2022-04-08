@@ -12,8 +12,17 @@ The code style proposed for Typescript for variables, methods, classes and such 
 
 This is a guide through the project files to help understand the project and maybe guide a contribution. If you're interested in put something to work, check the [API](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API) page.
 
+## index.ts
+
+Every folder in the project must haven and index.ts exporting all the content in the files inside the folder. This will help customization and development.
+
 ## [types.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/types.ts)
 
-All the types declared in the project must come here. This will help us track the available types and avoid having two types doing the same job. 
+All the types declared in the project must come here. This will help us track the available types and avoid having two types doing the same job.
+
+## [const.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/const.ts)
+
+If there's a constant value appearing throughout the project, it must be declared here, it's the same principle used in the `types.ts` file.
+
 
 
