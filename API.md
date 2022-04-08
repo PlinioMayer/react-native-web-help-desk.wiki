@@ -92,4 +92,5 @@ Defaults to:
 Configurations used when the property `useModal` is set to `false`.
 
 
+
 # useWebHelpDesk
