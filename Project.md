@@ -2,13 +2,11 @@
 
 This project was developed using Typescript as programming language (so far, no Javascript, but wouldn't be a problem) and Eslint as the linter. It also has been managed entirely by yarn as not to mess with the lockfiles and finally get rid of those annoying "another lockfile found!" messages. Following the pythonic approach "we're all grown up here", is the projects philosophy to keep every single piece of the code exportable and available, and every single component fully customizable through props (if you need a prop currently not passed, just make a pull request or let me know).
 
-***
 
 # Naming convention
 
 The code style proposed for Typescript for variables, methods, classes and such is all followed and reinforced by the linter. The files on the other hand follow this logic: if it's .ts a file exporting simple objects, variables, functions etc., it will follow a more Typescript(ish) filename using Kebab Case (this is also used when declaring hooks.). Now, if the file is .tsx with a react export default component, then Pascal Case will be used.
 
-***
 
 # Files and directories
 
