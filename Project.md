@@ -26,7 +26,7 @@ If there's a constant value appearing throughout the project, it must be declare
 
 ## [WebHelpDeskProvider.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/const.ts)
 
-This file has three main objectives: expose the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts) in a "programmer friendly" way, setting the context value and deciding whether to use 
+This file has three main objectives: expose the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts) in a "programmer friendly" way, setting the context value and deciding whether to use an [AbsoluteWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#absolutewebhelpdesktsx) or a 
 
 ## [context](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context)
 
@@ -35,6 +35,8 @@ This file has three main objectives: expose the [WebHelpDeskContext](https://git
 ## [components](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components)
 
 ### [AbsoluteWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/AbsoluteWebHelpDesk.tsx)
+
+### [ModalWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/ModalWebHelpDesk.tsx)
 
 
 
