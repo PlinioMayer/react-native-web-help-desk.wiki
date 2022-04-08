@@ -24,5 +24,13 @@ All the types declared in the project must come here. This will help us track th
 
 If there's a constant value appearing throughout the project, it must be declared here, it's the same principle used in the `types.ts` file.
 
+## [WebHelpDeskProvider.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/const.ts)
+
+This file has two main objectives: expose the WebHelpDeskContext
+
+## [context](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context)
+
+### [WebHelpDeskContext.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context/WebHelpDeskContext.ts)
+
 
 
