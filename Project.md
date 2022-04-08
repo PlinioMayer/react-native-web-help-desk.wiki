@@ -8,3 +8,4 @@ This project was developed using Typescript as programming language (so far, no 
 
 ## [types.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/types.ts)
 
+All the types declared in the project must come here. This will help us track the available types and avoid having two types doing the same job. If you're looking for the types reference, go [here]((https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API).
