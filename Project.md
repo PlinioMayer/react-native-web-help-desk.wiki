@@ -34,7 +34,7 @@ This is reserved to contexts created using [React Context](https://en.reactjs.or
 
 ### [WebHelpDeskContext.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context/WebHelpDeskContext.ts)
 
-This is the main project context and it's mainly used to make the [useWebHelpDesk]()
+This is the main project context and it's mainly used to make the [useWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#use-web-help-deskts) hook available to all its children.
 
 ## [components](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components)
 
