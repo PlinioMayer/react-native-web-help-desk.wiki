@@ -26,11 +26,15 @@ If there's a constant value appearing throughout the project, it must be declare
 
 ## [WebHelpDeskProvider.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/const.ts)
 
-This file has two main objectives: expose the WebHelpDeskContext
+This file has three main objectives: expose the [WebHelpDeskContext](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/Project#webhelpdeskcontextts) in a "programmer friendly" way, setting the context value and deciding whether to use 
 
 ## [context](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context)
 
 ### [WebHelpDeskContext.ts](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/context/WebHelpDeskContext.ts)
+
+## [components](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components)
+
+### [AbsoluteWebHelpDesk.tsx](https://github.com/PlinioMayer/react-native-web-help-desk/blob/master/src/components/AbsoluteWebHelpDesk.tsx)
 
 
 
