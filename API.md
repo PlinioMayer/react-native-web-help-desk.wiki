@@ -93,11 +93,11 @@ Configurations used when the property `useModal` is set to `false`.
 
 ### openScript
 
-Script executed using [webView.injectScript(initScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) every time the [useWebHelpDesk.open](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#open) is called.
+Script executed using [webView.injectScript(openScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) every time the [useWebHelpDesk.open](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#open) is called.
 
 ### closeScript
 
-Script executed using [webView.injectScript(initScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) every time the [useWebHelpDesk.open](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#close) is called.
+Script executed using [webView.injectScript(closeScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) every time the [useWebHelpDesk.open](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#close) is called.
 
 ***
 
@@ -106,6 +106,8 @@ Script executed using [webView.injectScript(initScript)](https://github.com/reac
 hook to give easy access to the context provided by the [WebHelpDeskProvider](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#webhelpdeskprovider) which is of the type [WebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#webhelpdesk). Please note that if the `useWebHelpDesk()` hook is called outside of the `WebHelpDeskProvider` it will throw [WebHelpDeskError](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#webhelpdeskerror)s with the message "WebHelpDesk not initialized" for the method `open` and `close`, and the method `injectScript` will be undefined. In simple words: outside `WebHelpDeskProvider` the `useWebHelpDesk` hook is useless.
 
 ## WebHelpDesk
+
+Type stored in the context provided by the [WebHelpDeskProvider](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#webhelpdeskprovider) and reached through the hook [useWebHelpDesk](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#usewebhelpdesk). It is a "control panel" for the web help desk and exposes methods to show, hide and inject scripts to it. It is also useful to keep track of the current web help desk state (is it ready to use? The webview has already started?).
 
 ### open
 
