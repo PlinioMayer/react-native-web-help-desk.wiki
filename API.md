@@ -91,6 +91,26 @@ Defaults to:
 
 Configurations used when the property `useModal` is set to `false`.
 
+### openScript
 
+Script executed using [webView.injectScript(initScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) every time the [useWebHelpDesk.open](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#open) is called.
+
+### openScript
+
+Script executed using [webView.injectScript(initScript)](https://github.com/react-native-webview/react-native-webview/blob/master/docs/Guide.md#the-injectjavascript-method) every time the [useWebHelpDesk.open](https://github.com/PlinioMayer/react-native-web-help-desk/wiki/API#usewebhelpdesk) is called.
+
+##
+
+***
 
 # useWebHelpDesk
+
+hook to give easy access to the context provided by the [WebHelpDeskProvider]() which is of the type [WebHelpDesk](). Please note that if the `useWebHelpDesk()` hook was called outside of the `WebHelpDeskProvider` it will throw [WebHelpDeskError]()s with the message "WebHelpDesk not initialized" for the method `open` and `close`, and the method `injectScript` will be undefined. In simple words: outside `WebHelpDeskProvider` the `useWebHelpDesk` hook is useless.
+
+## WebHelpDesk
+
+### open
+
+***
+
+# WebHelpDeskError
